@@ -36,8 +36,8 @@ class Welcome extends MY_Controller
 1. MY_Controller::__construct() $this->load->driver('straight');
 2. MY_Controller::_output() echo $this->straight->layout->output( $output );
 3. Straight_layout::output()
-    1. skin()
-    2. layout()
+    1. skin file css, js
+    2. layout file css, js
     3. view To Assets push
     4. css <link> add
     5. js <script> add
