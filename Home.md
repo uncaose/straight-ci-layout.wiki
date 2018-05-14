@@ -5,6 +5,7 @@ Welcome to the straight-ci-layout wiki!
 * layout
 * css
 * js
+* _view : view Alias
 
 ## Usage
 ```php
