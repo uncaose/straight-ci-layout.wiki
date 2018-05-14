@@ -1,6 +1,4 @@
-Welcome to the straight-ci-layout wiki!
-
-# Extend Loaded
+# Extend Load Method
 * skin
 * layout
 * css
