@@ -31,7 +31,7 @@ class Welcome extends MY_Controller
 }
 ```
 
-## Working Process
+## Process
 1. MY_Controller::__construct() $this->load->driver('straight');
 2. MY_Controller::_output() echo $this->straight->layout->output( $output );
 3. Straight_layout::output()
